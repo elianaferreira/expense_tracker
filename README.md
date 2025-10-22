@@ -1,8 +1,8 @@
 # Expense Tracker
 
-## Using Flutter
+## Flutter Application
 
-Simple app to track expenses, just to practice Flutter.
+Simple application to track expenses, just to practice Flutter.
 
 ## Features
 
